@@ -1,0 +1,5 @@
+1. Salin foto-ibu.jpg, foto-kecil.jpg, foto-sekarang.jpg, foto-keluarga.jpg, foto-kenangan.jpg ke public/assets/
+   (rasio 4:5 paling pas). Musik: public/assets/music.mp3.
+2. Lokal (Node 20+): npm install, lalu npm run dev. Cek build: npm run build && npm run preview
+3. Netlify: hubungkan repo (base directory = folder ini), atau npm run build lalu seret folder dist ke app.netlify.com/drop
+4. Pesan kartu: src/photos.ts. Isi surat: src/Letter.tsx

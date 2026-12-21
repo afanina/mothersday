@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700">
+<rect width="600" height="700" fill="#eadbd0"/>
+<rect x="35" y="35" width="530" height="630" rx="8" fill="#f8f0e8" stroke="#d8b9a8" stroke-width="3"/>
+<circle cx="300" cy="285" r="75" fill="#e3c7b8"/>
+<path d="M160 510 Q300 350 440 510" fill="none" stroke="#bd8980" stroke-width="18" stroke-linecap="round"/>
+<text x="300" y="590" font-family="Georgia,serif" font-size="27" fill="#8b6b60" text-anchor="middle">Your photo goes here ♡</text>
+</svg>
