@@ -1,0 +1,10 @@
+# The app (Vite + React + TypeScript, npm) lives in a subfolder of the repo.
+[build]
+  base = "hari_ibu_scrapbook"
+  # Install dependencies (incl. dev deps: typescript, vite) before building
+  command = "npm ci --include=dev && npm run build"
+  # Relative to the base directory
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
